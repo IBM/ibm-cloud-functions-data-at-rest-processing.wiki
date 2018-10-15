@@ -1,6 +1,6 @@
 # Short Name
 
-Run Serverless Functions on data at rest with Stock Market data
+Run Scheduled Serverless Functions on data at rest with Stock Market data
 
 # Short Description
 
@@ -69,13 +69,12 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Announcement
 
-Based on my personal experience with serverless, the time saved in not configuring an application’s back-end infrastructure is always beneficial to developers. I get to spend more time focusing on the code rather than managing the infrastructure. A serverless computing platform, despite the name, is actually still using servers to execute your functions. But you don’t have to worry about paying for idle time, because your functions are run only by events or run directly through REST APIs.
+Serverless computing has somewhat given developers a new platform that would quickly bring their code into production. Cloud computing has been around for a long time that helped developers move from an on-premise solution to a managed server where they would deploy their application. This helped developers save cost and time to bring their applications on the cloud. And now with serverless computing, it's taking out the management of servers for developers. This means that developers would only need to push their code in a serverless platform and have it run on events that they want or run them directly with REST APIs. This allows developers to quickly bring their application to production.
 
-One drawback I see in serverless is a cold start for functions. You experience this cold start the first time you run your function or when your function wasn’t run for a long time. Although can remedy this situation by using a cron job to warm up your serverless functions, there are times when you might want to consider using a server for your application.
+IBM Cloud Functions provides a serverless platform for developers who find that serverless would be their choice of deployment of their application. Serverless lets developers focus on what they are building and not worry about putting it in the cloud. Compared to other cloud computing solutions, this does not only save more time for developers but also save on the costs of provisioning and running a server on the cloud. Their code will only be executed when their application is in use and they will not be charged for idle time. A serverless platform will be really beneficial for startups that expects low user base on their early stages of their application.
 
-I created a code pattern titled [“Run serverless functions with image recognition”](https://developer.ibm.com/patterns/run-serverless-functions-with-image-recognition/) that uses a Cloudant database on IBM Cloud and triggers an action (a Cloud Function) based on changes in the database to classify images that are uploaded. It uses a serverless image recognition web app to showcase the serverless implementation. Try it out to see what a serverless implementation looks like for a web app that classify images as soon as you upload them in a database.
+I created a code pattern titled "Run Scheduled Serverless Functions on data at rest with Stock Market data" that uses a time-based schedule to execute the serverless functions. This can be called cron jobs. Having serverless cron jobs can be useful to process data at rest like some data in a Cloudant database. The application stores the stocks the user wants to follow in the database. The serverless function is configured to run everyday at a specific time although the user can change this. It's also using Watson Natural Language Understanding to gain sentiments and emotions on the news articles about the stocks the user followed. Also try it out to see how you can implement your own cron jobs using serverless functions and hopefully enhance your experience in developing and using IBM Cloud Functions.
 
-Another code pattern titled ["Run Serverless Functions on data at rest with Stock Market data"](https://developer.ibm.com/patterns/run-serverless-on-data-at-rest/) that uses a time-based schedule to execute the serverless functions. This can be called cron jobs. Having serverless cron jobs can be useful to process data at rest like some data in a Cloudant database. The application stores the stocks the user wants to follow in the database. The serverless function is configured to run everyday at a specific time although the user can change this. It's also using Watson Natural Language Understanding to gain sentiments and emotions on the news articles about the stocks the user followed. Also try it out to see how you can implement your own cron jobs using serverless functions.
 
 # Links
 
